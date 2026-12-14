@@ -5,3 +5,10 @@ html, body {
 canvas {
   display: block;
 }
+body{
+  background-color: black; color: white; font-family: Arial, Helvetica, sans-serif; padding: 40px;
+}
+h1{color: #D4AF37;}
+a{color: #D4AF37; text-decoration:none;  margin-right:  40px;
+} 
+img{width: 40%; height: auto;}

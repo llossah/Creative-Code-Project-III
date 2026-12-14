@@ -1,0 +1,6 @@
+- Original artwork: SQuare logo and The Language of Peace images — Louis Lossah.
+- Starter code: Instructor-provided p5.js Fall 2026 template.
+- Technical reference: https://p5js.org/reference/
+- Artistic inspiration: https://bruno-simon.com/
+- Artistic inspiration: https://www.ryojiikeda.com/project/datamatics/
+- Artistic inspiration: https://trcc.timrodenboeker.de/programming-posters/
